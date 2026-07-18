@@ -37,3 +37,8 @@ data/*.jsonl
 
 # AI assistant
 .assistant/
+
+# Secrets (API keys, credentials)
+.secrets/
+.env
+*.key
